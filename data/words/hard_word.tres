@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="WordDataBase" format=3 uid="uid://2iagh4le3dcn"]
+
+[ext_resource type="Script" uid="uid://cdlssl1uhwsd4" path="res://data/word_data.gd" id="1_kqtqv"]
+
+[resource]
+script = ExtResource("1_kqtqv")
+words = Array[String](["beautiful", "elephant", "wonderful", "adventure", "chocolate", "dangerous", "education", "fantastic", "generation", "happiness", "important", "judgement", "knowledge", "landscape", "mysterious", "particular", "question", "telephone", "universe", "celebrate", "vocabulary"])
+metadata/_custom_type_script = "uid://cdlssl1uhwsd4"

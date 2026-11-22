@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="WordDataBase" format=3 uid="uid://ck43vw8p283na"]
+
+[ext_resource type="Script" uid="uid://cdlssl1uhwsd4" path="res://data/word_data.gd" id="1_op2vd"]
+
+[resource]
+script = ExtResource("1_op2vd")
+words = Array[String](["cat", "dog", "run", "sun", "big", "box", "cup", "red", "bag", "top", "key", "map", "pen", "sky", "zoo", "ant", "mix", "bird", "book", "full", "easy", "fire", "dock", "goal", "door", "free", "high", "keep", "lamp", "iron", "lion", "long", "love", "meat", "next", "pack", "slow", "some", "rule", "sold", "tape", "wake", "wise", "week", "wind", "wish", "turn", "zone", "year", "zero", "wood"])
+metadata/_custom_type_script = "uid://cdlssl1uhwsd4"

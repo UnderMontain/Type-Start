@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://dl2u7feqkq2x7"]
+
+[ext_resource type="Script" uid="uid://btq030e7g3okv" path="res://scene/ui/word_ui.gd" id="1_e7ofo"]
+
+[node name="WordUI" type="Control" unique_id=1626833123 node_paths=PackedStringArray("h_box_container")]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_e7ofo")
+h_box_container = NodePath("HBoxContainer")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=2051854000]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2

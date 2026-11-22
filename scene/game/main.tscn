@@ -1,0 +1,444 @@
+[gd_scene format=3 uid="uid://b71f2q8guf145"]
+
+[ext_resource type="Script" uid="uid://cvhwothk2wk3r" path="res://scene/game/main.gd" id="1_3r3bt"]
+[ext_resource type="Script" uid="uid://bmw7cb4i77hiu" path="res://scene/game/word_containter.gd" id="2_hyorn"]
+[ext_resource type="Script" uid="uid://qnh0u8ur0ds5" path="res://script/controllers/input_controller.gd" id="2_om3bd"]
+[ext_resource type="Script" uid="uid://bxqupomn0lbre" path="res://scene/game/main_menu.gd" id="2_syah5"]
+[ext_resource type="Shader" uid="uid://bl6xmxfpxqt3" path="res://shader/ctr_shader.gdshader" id="3_fif1j"]
+[ext_resource type="PackedScene" uid="uid://dl2u7feqkq2x7" path="res://scene/ui/word_ui.tscn" id="3_g3g6g"]
+[ext_resource type="Script" uid="uid://ca2pxv85e7nvl" path="res://scene/ui/effect/effect.gd" id="4_8c4di"]
+[ext_resource type="Script" uid="uid://bl48316iev2pi" path="res://script/controllers/word_spawner.gd" id="5_syah5"]
+[ext_resource type="PackedScene" uid="uid://bimpfba3h0hyb" path="res://scene/ui/letter_ui.tscn" id="7_hw0qp"]
+[ext_resource type="Script" uid="uid://dsf2e4smaav6b" path="res://scene/ui/hud.gd" id="8_y73mg"]
+[ext_resource type="FontFile" uid="uid://d0xmifm54446m" path="res://assets/font/Electrolize-Regular.ttf" id="10_le8mt"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_pckug"]
+resource_local_to_scene = true
+font = ExtResource("10_le8mt")
+font_size = 60
+font_color = Color(0.37254903, 1, 0.56078434, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 12
+shadow_color = Color(0, 0, 0, 0.8627451)
+
+[sub_resource type="LabelSettings" id="LabelSettings_53ehi"]
+resource_local_to_scene = true
+font = ExtResource("10_le8mt")
+font_size = 60
+font_color = Color(0.37254903, 1, 0.56078434, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 12
+shadow_color = Color(0, 0, 0, 0.8627451)
+
+[sub_resource type="LabelSettings" id="LabelSettings_13l1l"]
+resource_local_to_scene = true
+font = ExtResource("10_le8mt")
+font_size = 60
+font_color = Color(0.37254903, 1, 0.56078434, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 12
+shadow_color = Color(0, 0, 0, 0.8627451)
+
+[sub_resource type="LabelSettings" id="LabelSettings_hw0qp"]
+resource_local_to_scene = true
+font = ExtResource("10_le8mt")
+font_size = 60
+font_color = Color(0.37254903, 1, 0.56078434, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 12
+shadow_color = Color(0, 0, 0, 0.8627451)
+
+[sub_resource type="LabelSettings" id="LabelSettings_kkglb"]
+resource_local_to_scene = true
+font = ExtResource("10_le8mt")
+font_size = 60
+font_color = Color(0.37254903, 1, 0.56078434, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 12
+shadow_color = Color(0, 0, 0, 0.8627451)
+
+[sub_resource type="LabelSettings" id="LabelSettings_p14bm"]
+resource_local_to_scene = true
+font = ExtResource("10_le8mt")
+font_size = 60
+font_color = Color(0.37254903, 1, 0.56078434, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 12
+shadow_color = Color(0, 0, 0, 0.8627451)
+
+[sub_resource type="LabelSettings" id="LabelSettings_we0ka"]
+resource_local_to_scene = true
+font = ExtResource("10_le8mt")
+font_size = 60
+font_color = Color(0.37254903, 1, 0.56078434, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 12
+shadow_color = Color(0, 0, 0, 0.8627451)
+
+[sub_resource type="LabelSettings" id="LabelSettings_ivgb7"]
+resource_local_to_scene = true
+font = ExtResource("10_le8mt")
+font_size = 60
+font_color = Color(0.37254903, 1, 0.56078434, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 12
+shadow_color = Color(0, 0, 0, 0.8627451)
+
+[sub_resource type="LabelSettings" id="LabelSettings_lem3x"]
+resource_local_to_scene = true
+font = ExtResource("10_le8mt")
+font_size = 60
+font_color = Color(0.37254903, 1, 0.56078434, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 12
+shadow_color = Color(0, 0, 0, 0.8627451)
+
+[sub_resource type="LabelSettings" id="LabelSettings_o4gnu"]
+resource_local_to_scene = true
+font = ExtResource("10_le8mt")
+font_size = 60
+font_color = Color(0.37254903, 1, 0.56078434, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 12
+shadow_color = Color(0, 0, 0, 0.8627451)
+
+[sub_resource type="LabelSettings" id="LabelSettings_u0vji"]
+resource_local_to_scene = true
+font = ExtResource("10_le8mt")
+font_size = 40
+font_color = Color(0.37254903, 1, 0.56078434, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 12
+shadow_color = Color(0, 0, 0, 0.8627451)
+
+[sub_resource type="LabelSettings" id="LabelSettings_lj7ei"]
+resource_local_to_scene = true
+font = ExtResource("10_le8mt")
+font_size = 40
+font_color = Color(0.37254903, 1, 0.56078434, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 12
+shadow_color = Color(0, 0, 0, 0.8627451)
+
+[sub_resource type="LabelSettings" id="LabelSettings_bgv6o"]
+resource_local_to_scene = true
+font = ExtResource("10_le8mt")
+font_size = 40
+font_color = Color(0.37254903, 1, 0.56078434, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 12
+shadow_color = Color(0, 0, 0, 0.8627451)
+
+[sub_resource type="LabelSettings" id="LabelSettings_84r50"]
+resource_local_to_scene = true
+font = ExtResource("10_le8mt")
+font_size = 40
+font_color = Color(0.37254903, 1, 0.56078434, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 12
+shadow_color = Color(0, 0, 0, 0.8627451)
+
+[sub_resource type="LabelSettings" id="LabelSettings_ly41x"]
+resource_local_to_scene = true
+font = ExtResource("10_le8mt")
+font_size = 40
+font_color = Color(0.37254903, 1, 0.56078434, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 12
+shadow_color = Color(0, 0, 0, 0.8627451)
+
+[sub_resource type="LabelSettings" id="LabelSettings_i68yg"]
+resource_local_to_scene = true
+font = ExtResource("10_le8mt")
+font_size = 40
+font_color = Color(0.37254903, 1, 0.56078434, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 12
+shadow_color = Color(0, 0, 0, 0.8627451)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_fif1j"]
+shader = ExtResource("3_fif1j")
+shader_parameter/overlay = true
+shader_parameter/scanlines_opacity = 0.4
+shader_parameter/scanlines_width = 0.25
+shader_parameter/grille_opacity = 0.0690000032775
+shader_parameter/resolution = Vector2(640, 480)
+shader_parameter/pixelate = false
+shader_parameter/roll = true
+shader_parameter/roll_speed = 0.84
+shader_parameter/roll_size = 99.61600473176
+shader_parameter/roll_variation = 1.36900006176762
+shader_parameter/distort_intensity = 0.0010000000475
+shader_parameter/noise_opacity = 0.0590000028025
+shader_parameter/noise_speed = 5.0
+shader_parameter/static_noise_intensity = 0.0770000036575
+shader_parameter/aberration = 4.7499999933364734e-08
+shader_parameter/brightness = 1.4
+shader_parameter/discolor = true
+shader_parameter/warp_amount = 0.39600001881
+shader_parameter/clip_warp = false
+shader_parameter/vignette_intensity = 0.4
+shader_parameter/vignette_opacity = 0.50000002375
+
+[sub_resource type="LabelSettings" id="LabelSettings_hyorn"]
+font = ExtResource("10_le8mt")
+font_size = 32
+font_color = Color(2.8878452e-07, 0.98854333, 0.61384195, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 12
+shadow_color = Color(0, 0, 0, 0.8627451)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_gkot8"]
+shader = ExtResource("3_fif1j")
+shader_parameter/overlay = true
+shader_parameter/scanlines_opacity = 0.4
+shader_parameter/scanlines_width = 0.25
+shader_parameter/grille_opacity = 0.0690000032775
+shader_parameter/resolution = Vector2(640, 480)
+shader_parameter/pixelate = false
+shader_parameter/roll = true
+shader_parameter/roll_speed = 0.84
+shader_parameter/roll_size = 99.61600473176
+shader_parameter/roll_variation = 1.36900006176762
+shader_parameter/distort_intensity = 0.0010000000475
+shader_parameter/noise_opacity = 0.0590000028025
+shader_parameter/noise_speed = 5.0
+shader_parameter/static_noise_intensity = 0.0770000036575
+shader_parameter/aberration = 4.7499999933364734e-08
+shader_parameter/brightness = 1.4
+shader_parameter/discolor = true
+shader_parameter/warp_amount = 1.110000052725
+shader_parameter/clip_warp = false
+shader_parameter/vignette_intensity = 0.4
+shader_parameter/vignette_opacity = 0.50000002375
+
+[node name="Main" type="Node" unique_id=3958624 node_paths=PackedStringArray("word_containter", "input_controller", "word_spawner", "main_menu", "hud", "effect")]
+script = ExtResource("1_3r3bt")
+word_containter = NodePath("WordContainter")
+input_controller = NodePath("InputController")
+word_spawner = NodePath("WordSpawner")
+main_menu = NodePath("MainMenu")
+hud = NodePath("Hud")
+effect = NodePath("Effect")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1568027128]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.27043498, 0.33505037, 0.27037004, 1)
+
+[node name="Effect" type="Node2D" parent="." unique_id=1235040286]
+script = ExtResource("4_8c4di")
+
+[node name="WordContainter" type="Control" parent="." unique_id=1045048036]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_hyorn")
+
+[node name="InputController" type="Node" parent="." unique_id=1883953838]
+script = ExtResource("2_om3bd")
+
+[node name="WordSpawner" type="Node" parent="." unique_id=225169011 node_paths=PackedStringArray("time_spawn")]
+script = ExtResource("5_syah5")
+time_spawn = NodePath("Timer")
+
+[node name="Timer" type="Timer" parent="WordSpawner" unique_id=1661982179]
+wait_time = 1.5
+
+[node name="MainMenu" type="Control" parent="." unique_id=39775084]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_syah5")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MainMenu" unique_id=172595667]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -39.0
+offset_top = 83.0
+offset_right = 39.0
+offset_bottom = 123.0
+grow_horizontal = 2
+
+[node name="LetterUI" parent="MainMenu/HBoxContainer" unique_id=1730252525 instance=ExtResource("7_hw0qp")]
+layout_mode = 2
+text = "T"
+label_settings = SubResource("LabelSettings_pckug")
+
+[node name="LetterUI2" parent="MainMenu/HBoxContainer" unique_id=1960950690 instance=ExtResource("7_hw0qp")]
+layout_mode = 2
+text = "Y"
+label_settings = SubResource("LabelSettings_53ehi")
+
+[node name="LetterUI3" parent="MainMenu/HBoxContainer" unique_id=117690053 instance=ExtResource("7_hw0qp")]
+layout_mode = 2
+text = "P"
+label_settings = SubResource("LabelSettings_13l1l")
+
+[node name="LetterUI4" parent="MainMenu/HBoxContainer" unique_id=1165386878 instance=ExtResource("7_hw0qp")]
+layout_mode = 2
+text = "E"
+label_settings = SubResource("LabelSettings_hw0qp")
+
+[node name="LetterUI5" parent="MainMenu/HBoxContainer" unique_id=1163057692 instance=ExtResource("7_hw0qp")]
+layout_mode = 2
+text = "-           "
+label_settings = SubResource("LabelSettings_kkglb")
+
+[node name="LetterUI6" parent="MainMenu/HBoxContainer" unique_id=483104969 instance=ExtResource("7_hw0qp")]
+layout_mode = 2
+text = "S"
+label_settings = SubResource("LabelSettings_p14bm")
+
+[node name="LetterUI7" parent="MainMenu/HBoxContainer" unique_id=1834209678 instance=ExtResource("7_hw0qp")]
+layout_mode = 2
+text = "T"
+label_settings = SubResource("LabelSettings_we0ka")
+
+[node name="LetterUI8" parent="MainMenu/HBoxContainer" unique_id=1552302014 instance=ExtResource("7_hw0qp")]
+layout_mode = 2
+text = "A"
+label_settings = SubResource("LabelSettings_ivgb7")
+
+[node name="LetterUI9" parent="MainMenu/HBoxContainer" unique_id=2077101134 instance=ExtResource("7_hw0qp")]
+layout_mode = 2
+text = "R"
+label_settings = SubResource("LabelSettings_lem3x")
+
+[node name="LetterUI10" parent="MainMenu/HBoxContainer" unique_id=366685770 instance=ExtResource("7_hw0qp")]
+layout_mode = 2
+text = "T"
+label_settings = SubResource("LabelSettings_o4gnu")
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MainMenu" unique_id=1053209096]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -193.0
+offset_top = 252.0
+offset_right = 194.0
+offset_bottom = 324.0
+grow_horizontal = 2
+alignment = 1
+
+[node name="LetterUI" parent="MainMenu/HBoxContainer2" unique_id=527016448 instance=ExtResource("7_hw0qp")]
+layout_mode = 2
+text = "0"
+label_settings = SubResource("LabelSettings_u0vji")
+
+[node name="LetterUI2" parent="MainMenu/HBoxContainer2" unique_id=897010766 instance=ExtResource("7_hw0qp")]
+layout_mode = 2
+text = "0"
+label_settings = SubResource("LabelSettings_lj7ei")
+
+[node name="LetterUI3" parent="MainMenu/HBoxContainer2" unique_id=1961305143 instance=ExtResource("7_hw0qp")]
+layout_mode = 2
+text = "0"
+label_settings = SubResource("LabelSettings_bgv6o")
+
+[node name="LetterUI4" parent="MainMenu/HBoxContainer2" unique_id=1898940712 instance=ExtResource("7_hw0qp")]
+layout_mode = 2
+text = "0"
+label_settings = SubResource("LabelSettings_84r50")
+
+[node name="LetterUI5" parent="MainMenu/HBoxContainer2" unique_id=610709292 instance=ExtResource("7_hw0qp")]
+layout_mode = 2
+text = "0"
+label_settings = SubResource("LabelSettings_ly41x")
+
+[node name="LetterUI6" parent="MainMenu/HBoxContainer2" unique_id=1606396236 instance=ExtResource("7_hw0qp")]
+layout_mode = 2
+text = "0"
+label_settings = SubResource("LabelSettings_i68yg")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MainMenu" unique_id=1826931502]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="WordUI" parent="MainMenu/VBoxContainer" unique_id=1626833123 instance=ExtResource("3_g3g6g")]
+layout_mode = 2
+movement_enable = false
+
+[node name="ColorRect" type="ColorRect" parent="MainMenu" unique_id=138812634]
+material = SubResource("ShaderMaterial_fif1j")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.39688927, 0.39688927, 0.39688924, 1)
+
+[node name="Hud" type="Control" parent="." unique_id=1131212853]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("8_y73mg")
+
+[node name="Score" type="Label" parent="Hud" unique_id=890324327]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -61.5
+offset_top = 47.85
+offset_right = 61.5
+offset_bottom = 97.85006
+grow_horizontal = 2
+text = "000000"
+label_settings = SubResource("LabelSettings_hyorn")
+horizontal_alignment = 1
+
+[node name="Control" type="ColorRect" parent="Hud" unique_id=1114411457]
+material = SubResource("ShaderMaterial_gkot8")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[connection signal="timeout" from="WordSpawner/Timer" to="WordSpawner" method="_on_timer_timeout"]

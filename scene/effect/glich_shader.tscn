@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://du4j0wfdqjk3a"]
+
+[node name="Glitch" type="ColorRect" unique_id=1540288869]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -660.0
+offset_right = 664.0
+offset_bottom = 41.0
+grow_horizontal = 2

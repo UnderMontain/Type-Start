@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="WordDataBase" format=3 uid="uid://bhhnlkluxtqja"]
+
+[ext_resource type="Script" uid="uid://cdlssl1uhwsd4" path="res://data/word_data.gd" id="1_7upqf"]
+
+[resource]
+script = ExtResource("1_7upqf")
+words = Array[String](["house", "simple", "garden", "planet", "apple", "happy", "notice", "image", "joker", "flame", "river", "yellow", "pencil", "temple", "engine", "lemon", "island", "oxygen", "dessert", "wallet", "rocket", "monkey", "nation", "object", "family", "cactus", "sample", "canvas", "secret", "manual", "farmer", "remote", "output", "factor", "purple", "comedy", "laptop", "normal", "empire", "helmet", "gadget", "hunter", "ignore", "ranger"])
+metadata/_custom_type_script = "uid://cdlssl1uhwsd4"

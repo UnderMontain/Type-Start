@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://t0ywpkop6qxd"]
+
+[ext_resource type="Script" uid="uid://dtclog08re1ha" path="res://scene/effect/line_2d.gd" id="1_0tigq"]
+
+[sub_resource type="Curve" id="Curve_0tigq"]
+_data = [Vector2(0.3, 0.3), 0.0, 0.56453836, 0, 0, Vector2(1, 0.6), 0.0, 0.0, 0, 0]
+point_count = 2
+metadata/_snap_enabled = true
+
+[node name="Line2D" type="Line2D" unique_id=1570450685]
+width_curve = SubResource("Curve_0tigq")
+default_color = Color(0.7294118, 1, 0.7882353, 1)
+script = ExtResource("1_0tigq")
